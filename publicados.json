@@ -171,12 +171,20 @@
    "urn": "urn:li:ugcPost:7531486002083921920",
    "hash": "5eb47395d3e07dfee02c47d4873a2832ac5fe78e1a7343b22bab6a3c58ee69b9",
    "aviso": "O LinkedIn não aceitou o comentário com as fontes."
+  },
+  "66": {
+   "em": "2026-12-01T22:12:47+00:00",
+   "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7533654362758475776/",
+   "urn": "urn:li:ugcPost:7533654362758475776",
+   "hash": "3a860dff0817b081c3df9a310c062984ec98bae459f30fbcb696f438e4920580",
+   "aviso": "O LinkedIn não aceitou o comentário com as fontes."
   }
  },
  "_status": {
-  "em": "2026-12-01T20:21:54+00:00",
+  "em": "2026-12-01T22:12:47+00:00",
   "situacao": "ok",
-  "mensagem": "Nada para publicar agora.",
-  "pendentes": 0
+  "mensagem": "Publicado: A manutenção das cautelares contra Flávio Bolsonaro é uma resposta à fuga",
+  "pendentes": 0,
+  "ultimo": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7533654362758475776/"
  }
 }
